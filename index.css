@@ -111,3 +111,12 @@ a {
 .activity-icon {
     top: 50%;
 }
+
+.left-icon {
+    cursor: pointer;
+}
+
+.left-icon:hover {
+    transform: scale(1.08);
+    opacity: 1;
+}
