@@ -1,0 +1,2 @@
+- [ ] Edit index.html: Wrap contact info (h3 and ul) in <div class="contact-page"> and move h1 into <div class="content-page">
+- [ ] Edit index.css: Add text-align: center to .content-page to center h1
